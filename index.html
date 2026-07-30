@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mai Mohamed | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header & Navigation -->
+    <header>
+        <div class="logo">Mai Mohammed</div>
+        <nav>
+            <ul>
+                <li><a href="#about">about</a></li>
+                <li><a href="#skills">skils</a></li>
+                <li><a href="#projects">project</a></li>
+                <li><a href="#contact">contant</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- About Section -->
+        <section id="about" class="section">
+            <h1>Hi im Mai Mohammed</h1>
+            <p>I am a Computer and system Engineering student (Wep Development)</p>
+        </section>
+
+        
+        <section id="skills" class="section">
+            <h2>(Skills)</h2>
+            <div class="skills-container">
+                <span class="skill-tag">HTML5</span>
+                <span class="skill-tag">CSS3</span>
+                <span class="skill-tag">JavaScript</span>
+                <span class="skill-tag">Tailwind CSS</span>
+                <span class="skill-tag">Git & GitHub</span>
+                <span class="skill-tag">Responsive Design</span>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="section">
+            <h2>(Projects)</h2>
+            <div class="projects-grid">
+                
+                <!-- مشروع 1 -->
+                <div class="project-card">
+                    <h3>My Project 1</h3>
+                    <p>Developed and deployed a responsive web application using html,css and published on GitHub</p>
+                    <a href="https://github.com/maimohamed125840-dev/my-project-1" target="_blank" class="btn">show project on GitHub</a>
+                </div>
+
+                <!-- مشروع 2 -->
+                <div class="project-card">
+                    <h3>My Project 2</h3>
+                    <p>Developed and deployed a responsive web application using html,css and published on GitHub</p>
+                    <a href="#" target="_blank" class="btn">show project on GitHub</a>
+                </div>
+ 
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section">
+            <h2>(Contact Me)</h2>
+            <form class="contact-form" onsubmit="event.preventDefault(); alert('تم إرسال رسالتك بنجاح!');">
+                <input type="text" placeholder="الاسم" required>
+                <input type="email" placeholder="البريد الإلكتروني" required>
+                <textarea rows="4" placeholder="رسالتك..." required></textarea>
+                <button type="submit" class="btn">sent messege</button>
+            </form>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>جميع الحقوق محفوظة &copy; 2026 - mai mohammed</p>
+    </footer>
+
+</body>
+</html>
